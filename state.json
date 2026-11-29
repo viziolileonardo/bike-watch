@@ -316501,16 +316501,47 @@
    "ai_reason": "(rule) complete bike listed as Giant \u2014 no link to the stolen bike's components",
    "level": "digest",
    "first_seen": "2026-11-29T00:34:26+00:00"
+  },
+  "ebay:v1|198832627886|0": {
+   "id": "ebay:v1|198832627886|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/198832627886?_skw=road+bike&hash=item2e4b5920ae:g:SNYAAeSwsHJrC9dP",
+   "title": "Divorce Lawyer,  Sales  Liquidation Company Mustang MU57 END Road Works",
+   "description": "",
+   "location": "TD11***",
+   "price_text": "\u00a31230.70",
+   "price": 1230.7,
+   "image": "https://i.ebayimg.com/images/g/SNYAAeSwsHJrC9dP/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-11-29T07:53:37+00:00",
+   "blue_score": 0.001
+  },
+  "ebay:v1|267857599937|0": {
+   "id": "ebay:v1|267857599937|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/267857599937?_skw=road+bike&hash=item3e5d8e9dc1:g:3M8AAeSwp5trC4iR",
+   "title": "Giant Rapid Hybrid Road Bike Size Medium Recently Serviced And In Good Condition",
+   "description": "",
+   "location": "N19***",
+   "price_text": "\u00a3362.68",
+   "price": 362.68,
+   "image": "https://i.ebayimg.com/images/g/3M8AAeSwp5trC4iR/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Giant \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-11-29T07:53:37+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 991,
+   "fail_streak": 992,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 465,
+   "fail_streak": 466,
    "warned": true,
    "ever_ok": true
   },
@@ -316520,15 +316551,15 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-11-28T03:17:17",
    "2026-11-28T11:49:46",
    "2026-11-28T19:10:37",
-   "2026-11-29T00:34:29"
+   "2026-11-29T00:34:29",
+   "2026-11-29T07:53:37"
   ],
   "last_heartbeat": "2026-11-28",
-  "last_status": "2026-11-29T00",
+  "last_status": "2026-11-29T07",
   "shopify": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "warned": false,
    "ever_ok": true
   },
