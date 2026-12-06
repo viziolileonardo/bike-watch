@@ -327834,16 +327834,109 @@
    "level": "digest",
    "first_seen": "2026-12-06T00:28:20+00:00",
    "blue_score": 0.096
+  },
+  "ebay:v1|377708514349|0": {
+   "id": "ebay:v1|377708514349|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/377708514349?_skw=road+bike&hash=item57f12e8c2d:g:x4EAAeSwRelrFRNK",
+   "title": "Giant Propel Advanced Pro 0 Aero Road Bike Carbon Fiber Dura Ace Di2",
+   "description": "",
+   "location": "OX10***",
+   "price_text": "\u00a31740.70",
+   "price": 1740.7,
+   "image": "https://i.ebayimg.com/images/g/x4EAAeSwRelrFRNK/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Giant \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-06T08:01:08+00:00"
+  },
+  "ebay:v1|920224009811|0": {
+   "id": "ebay:v1|920224009811|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/920224009811?_skw=road+bike&hash=itemd641a00e53:g:n4gAAeSwXNNrFRIY",
+   "title": "Factor 02 Frameset UK special edition colourway",
+   "description": "",
+   "location": "BD13***",
+   "price_text": "\u00a31026.70",
+   "price": 1026.7,
+   "image": "https://i.ebayimg.com/images/g/n4gAAeSwXNNrFRIY/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-06T08:01:08+00:00",
+   "blue_score": 0.007
+  },
+  "ebay:v1|960279311679|0": {
+   "id": "ebay:v1|960279311679|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/960279311679?_skw=road+bike&hash=itemdf951b753f:g:UwUAAeSwA0ZrFQQR",
+   "title": "Canyon Grail CF SL7",
+   "description": "",
+   "location": "PR5***",
+   "price_text": "\u00a31638.70",
+   "price": 1638.7,
+   "image": "https://i.ebayimg.com/images/g/UwUAAeSwA0ZrFQQR/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Canyon \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-06T08:01:08+00:00"
+  },
+  "ebay:v1|117558736832|0": {
+   "id": "ebay:v1|117558736832|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/117558736832?_skw=road+bike&hash=item1b5f0bf7c0:g:qE8AAeSw~VprFMuG",
+   "title": "For Harley Road King Sissy Bar Passenger Backrest 2009-2022 Road Glide CVO Steel",
+   "description": "",
+   "location": "SG6***",
+   "price_text": "\u00a3449.90",
+   "price": 449.9,
+   "image": "https://i.ebayimg.com/images/g/qE8AAeSw~VprFMuG/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-06T08:01:09+00:00",
+   "blue_score": 0.0
+  },
+  "ebay:v1|287782552403|0": {
+   "id": "ebay:v1|287782552403|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/287782552403?_skw=road+bike&hash=item43012d4353:g:NqMAAeSwgf9rFMga",
+   "title": "Specialised Allez Road Bike 58cm",
+   "description": "",
+   "location": "RM3***",
+   "price_text": "\u00a3208.70",
+   "price": 208.7,
+   "image": "https://i.ebayimg.com/images/g/NqMAAeSwgf9rFMga/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-06T08:01:09+00:00",
+   "blue_score": 0.201
+  },
+  "ebay:v1|307320255549|0": {
+   "id": "ebay:v1|307320255549|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/307320255549?_skw=road+bike&hash=item478db6f43d:g:JeAAAeSwVH1rFGut",
+   "title": "Ribble R872 Ultegra SE Road Bike - Rim brake 2017 model Size Large ( 53.5cm)",
+   "description": "",
+   "location": "MK45***",
+   "price_text": "\u00a3771.70",
+   "price": 771.7,
+   "image": "https://i.ebayimg.com/images/g/JeAAAeSwVH1rFGut/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Ribble \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-06T08:01:09+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1006,
+   "fail_streak": 1007,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 480,
+   "fail_streak": 481,
    "warned": true,
    "ever_ok": true
   },
@@ -327853,13 +327946,13 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-05T01:46:38",
    "2026-12-05T09:52:36",
    "2026-12-05T18:28:43",
-   "2026-12-06T00:28:24"
+   "2026-12-06T00:28:24",
+   "2026-12-06T08:01:09"
   ],
   "last_heartbeat": "2026-12-05",
-  "last_status": "2026-12-06T00",
+  "last_status": "2026-12-06T08",
   "shopify": {
    "fail_streak": 0,
    "warned": false,
