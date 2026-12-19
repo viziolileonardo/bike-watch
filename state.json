@@ -348581,16 +348581,48 @@
    "ai_reason": "(rule) complete bike listed as Giant \u2014 no link to the stolen bike's components",
    "level": "digest",
    "first_seen": "2026-12-19T02:05:11+00:00"
+  },
+  "ebay:v1|880219557730|0": {
+   "id": "ebay:v1|880219557730|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/880219557730?_skw=road+bike&hash=itemccf12c8f62:g:F8MAAeSw0uxrJikE",
+   "title": "Lapierre Esensium 5.2 2021 Road Bike Size Medium Excellent Condition",
+   "description": "",
+   "location": "PE2***",
+   "price_text": "\u00a3822.70",
+   "price": 822.7,
+   "image": "https://i.ebayimg.com/images/g/F8MAAeSw0uxrJikE/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Lapierre \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-19T07:50:24+00:00"
+  },
+  "ebay:v1|198878566355|0": {
+   "id": "ebay:v1|198878566355|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/198878566355?_skw=road+bike&hash=item2e4e1617d3:g:eikAAeSwfgNrJQKd",
+   "title": "Specialized Diverge Road Bike 54cm 700C Black/Red Drop Bar Mech Disc Brakes",
+   "description": "",
+   "location": "B30***",
+   "price_text": "\u00a3414.70",
+   "price": 414.7,
+   "image": "https://i.ebayimg.com/images/g/eikAAeSwfgNrJQKd/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Specialized \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-19T07:50:24+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1038,
+   "fail_streak": 1039,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 512,
+   "fail_streak": 513,
    "warned": true,
    "ever_ok": true
   },
@@ -348600,18 +348632,18 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-18T02:14:55",
    "2026-12-18T08:13:04",
    "2026-12-18T14:59:19",
    "2026-12-18T19:44:31",
    "2026-12-18T23:11:04",
-   "2026-12-19T02:05:12"
+   "2026-12-19T02:05:12",
+   "2026-12-19T07:50:24"
   ],
   "last_heartbeat": "2026-12-18",
-  "last_status": "2026-12-19T02",
+  "last_status": "2026-12-19T07",
   "shopify": {
-   "fail_streak": 5,
-   "warned": false,
+   "fail_streak": 6,
+   "warned": true,
    "ever_ok": true
   },
   "ebay": {
