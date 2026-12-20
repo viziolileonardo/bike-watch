@@ -350298,16 +350298,63 @@
    "level": "digest",
    "first_seen": "2026-12-19T23:37:16+00:00",
    "blue_score": 0.16
+  },
+  "ebay:v1|257906205256|0": {
+   "id": "ebay:v1|257906205256|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/257906205256?_skw=road+bike&hash=item3c0c686248:g:7WQAAeSw2wZrJx4z",
+   "title": "Giant TCR Advanced 1 Large 2025 Gloss Asphalt Green Mercury Road Bike Ex-demo",
+   "description": "",
+   "location": "TN30***",
+   "price_text": "\u00a32087.99",
+   "price": 2087.99,
+   "image": "https://i.ebayimg.com/images/g/7WQAAeSw2wZrJx4z/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Giant \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-20T02:18:29+00:00"
+  },
+  "ebay:v1|820503020871|0": {
+   "id": "ebay:v1|820503020871|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/820503020871?_skw=road+bike&hash=itembf09ca8547:g:LhQAAeSwdI9q2JTg",
+   "title": "Vipcoo H3 Black Mini Electric Dirt Bikes Motocross Off-Road \u00a31399",
+   "description": "",
+   "location": "DN6***",
+   "price_text": "\u00a31433.68",
+   "price": 1433.68,
+   "image": "https://i.ebayimg.com/images/g/LhQAAeSwdI9q2JTg/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) not a bicycle listing",
+   "level": "digest",
+   "first_seen": "2026-12-20T02:18:29+00:00"
+  },
+  "marktplaats:m2478810117": {
+   "id": "marktplaats:m2478810117",
+   "source": "Marktplaats (NL)",
+   "query": "(catch-all newest)",
+   "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-racefietsen/m2478810117-carbon-racefiets-ultegra-di2-maat-56",
+   "title": "Carbon racefiets, Ultegra Di2, maat 56",
+   "description": "Italiaanse carbon racefiets, maat 56, in goede staat en direct klaar om mee te rijden. Geen grote valschade en met een nieuwe ketting en nieuw kettingblad. Specificaties  frame: carbon, maat 56 groeps",
+   "location": "Weesp",
+   "price_text": "\u20ac995",
+   "price": 995.0,
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4826dff6-74c6-4e93-a336-c751e4dee5e3?rule=ecg_mp_eps$_82.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-20T02:18:30+00:00",
+   "blue_score": 0.0
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1043,
+   "fail_streak": 1044,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 517,
+   "fail_streak": 518,
    "warned": true,
    "ever_ok": true
   },
@@ -350317,17 +350364,17 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-19T02:05:12",
    "2026-12-19T07:50:24",
    "2026-12-19T13:39:47",
    "2026-12-19T17:57:41",
    "2026-12-19T20:43:14",
-   "2026-12-19T23:37:18"
+   "2026-12-19T23:37:18",
+   "2026-12-20T02:18:30"
   ],
   "last_heartbeat": "2026-12-19",
-  "last_status": "2026-12-19T23",
+  "last_status": "2026-12-20T02",
   "shopify": {
-   "fail_streak": 10,
+   "fail_streak": 11,
    "warned": true,
    "ever_ok": true
   },
