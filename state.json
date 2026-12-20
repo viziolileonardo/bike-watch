@@ -350345,16 +350345,48 @@
    "level": "digest",
    "first_seen": "2026-12-20T02:18:30+00:00",
    "blue_score": 0.0
+  },
+  "ebay:v1|407445437262|0": {
+   "id": "ebay:v1|407445437262|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/407445437262?_skw=road+bike&hash=item5edda3fb4e:g:vdUAAeSwKWhrJ5HX",
+   "title": "Specialized Tarmac Expert SL Carbon Road Bike \u2013 56cm \u2013 Shimano Ultegra",
+   "description": "",
+   "location": "SE8***",
+   "price_text": "\u00a3433.99",
+   "price": 433.99,
+   "image": "https://i.ebayimg.com/images/g/vdUAAeSwKWhrJ5HX/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Specialized \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-20T08:40:05+00:00"
+  },
+  "ebay:v1|960331451131|0": {
+   "id": "ebay:v1|960331451131|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/960331451131?_skw=road+bike&hash=itemdf98370afb:g:qv8AAeSwmN5rJw60",
+   "title": "Giant Road  Bike",
+   "description": "",
+   "location": "YO30***",
+   "price_text": "\u00a3720.70",
+   "price": 720.7,
+   "image": "https://i.ebayimg.com/images/g/qv8AAeSwmN5rJw60/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Giant \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-20T08:40:05+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1044,
+   "fail_streak": 1045,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 518,
+   "fail_streak": 519,
    "warned": true,
    "ever_ok": true
   },
@@ -350364,17 +350396,17 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-19T07:50:24",
    "2026-12-19T13:39:47",
    "2026-12-19T17:57:41",
    "2026-12-19T20:43:14",
    "2026-12-19T23:37:18",
-   "2026-12-20T02:18:30"
+   "2026-12-20T02:18:30",
+   "2026-12-20T08:40:05"
   ],
   "last_heartbeat": "2026-12-19",
-  "last_status": "2026-12-20T02",
+  "last_status": "2026-12-20T08",
   "shopify": {
-   "fail_streak": 11,
+   "fail_streak": 12,
    "warned": true,
    "ever_ok": true
   },
