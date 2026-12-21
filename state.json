@@ -351998,16 +351998,47 @@
    "ai_reason": "(rule) complete bike listed as Trek \u2014 no link to the stolen bike's components",
    "level": "digest",
    "first_seen": "2026-12-20T22:00:12+00:00"
+  },
+  "ebay:v1|860250710124|0": {
+   "id": "ebay:v1|860250710124|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/860250710124?_skw=road+bike&hash=itemc84af0206c:g:ljAAAeSw-EZrKGVG",
+   "title": "Planet X 50 700C Carbon track Wheelset",
+   "description": "",
+   "location": "OX12***",
+   "price_text": "\u00a3260.70",
+   "price": 260.7,
+   "image": "https://i.ebayimg.com/images/g/ljAAAeSw-EZrKGVG/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Planet X \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-21T01:14:23+00:00"
+  },
+  "ebay:v1|840237622819|0": {
+   "id": "ebay:v1|840237622819|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/840237622819?_skw=road+bike&hash=itemc3a210a623:g:~BgAAeSwSFNrKF5y",
+   "title": "Ultra WTO 46 carbon wheel set  superficial scratches caused by curb impact",
+   "description": "",
+   "location": "CT21***",
+   "price_text": "\u00a3649.30",
+   "price": 649.3,
+   "image": "https://i.ebayimg.com/images/g/~BgAAeSwSFNrKF5y/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-21T01:14:24+00:00",
+   "blue_score": 0.064
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1048,
+   "fail_streak": 1049,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 522,
+   "fail_streak": 523,
    "warned": true,
    "ever_ok": true
   },
@@ -352017,17 +352048,17 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-19T23:37:18",
    "2026-12-20T02:18:30",
    "2026-12-20T08:40:05",
    "2026-12-20T14:55:12",
    "2026-12-20T18:57:00",
-   "2026-12-20T22:00:13"
+   "2026-12-20T22:00:13",
+   "2026-12-21T01:14:24"
   ],
   "last_heartbeat": "2026-12-20",
-  "last_status": "2026-12-20T22",
+  "last_status": "2026-12-21T01",
   "shopify": {
-   "fail_streak": 15,
+   "fail_streak": 16,
    "warned": true,
    "ever_ok": true
   },
