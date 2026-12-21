@@ -352029,16 +352029,63 @@
    "level": "digest",
    "first_seen": "2026-12-21T01:14:24+00:00",
    "blue_score": 0.064
+  },
+  "ebay:v1|267878218833|0": {
+   "id": "ebay:v1|267878218833|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/267878218833?_skw=road+bike&hash=item3e5ec93c51:g:BywAAeSwA9hrKK33",
+   "title": "Cannondale supersix evo 56cm",
+   "description": "",
+   "location": "LL28***",
+   "price_text": "\u00a3363.70",
+   "price": 363.7,
+   "image": "https://i.ebayimg.com/images/g/BywAAeSwA9hrKK33/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Cannondale \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-21T07:15:25+00:00"
+  },
+  "marktplaats:m2449624313": {
+   "id": "marktplaats:m2449624313",
+   "source": "Marktplaats (NL)",
+   "query": "(catch-all newest)",
+   "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-racefietsen/m2449624313-bmc-kaius-01-ltd-25-gravelbike-54cm-sram-etap-1x12-carbon",
+   "title": "BMC Kaius 01 LTD \u201825 Gravelbike, 54cm, Sram eTap 1x12 Carbon",
+   "description": "Te koop aangeboden: in zeer goede staat verkerende bmc kaius 01 carbon gravel bike 54cm, frame van januari 2025 (geschikt voor personen tussen de 168m - 182m). Super lichte en comfortabele fiets! Ook ",
+   "location": "Arnhem",
+   "price_text": "\u20ac3150",
+   "price": 3150.0,
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a4626467-b22c-4834-8101-241f9cf1ad5b?rule=ecg_mp_eps$_82.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Bmc \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-21T07:15:25+00:00"
+  },
+  "marktplaats:m2479222170": {
+   "id": "marktplaats:m2479222170",
+   "source": "Marktplaats (NL)",
+   "query": "(catch-all newest)",
+   "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-racefietsen/m2479222170-zo-goed-als-nieuwe-superior-x-road-gf-carbon-racefiets",
+   "title": "Zo goed als nieuwe Superior X-Road GF carbon racefiets",
+   "description": "Prachtige en in uitstekende staat verkeerende superior x-road gf carbon racefiets / gravelbike met hoogwaardige afmontage shimano di2. De fiets heeft een lichtgewicht carbon frame, carbon wielen van d",
+   "location": "Geleen",
+   "price_text": "\u20ac2500",
+   "price": 2500.0,
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7c695603-3b55-403d-adef-cc41c70abb1c?rule=ecg_mp_eps$_82.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-21T07:15:25+00:00",
+   "blue_score": 0.065
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1049,
+   "fail_streak": 1050,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 523,
+   "fail_streak": 524,
    "warned": true,
    "ever_ok": true
   },
@@ -352048,17 +352095,17 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-20T02:18:30",
    "2026-12-20T08:40:05",
    "2026-12-20T14:55:12",
    "2026-12-20T18:57:00",
    "2026-12-20T22:00:13",
-   "2026-12-21T01:14:24"
+   "2026-12-21T01:14:24",
+   "2026-12-21T07:15:25"
   ],
   "last_heartbeat": "2026-12-20",
-  "last_status": "2026-12-21T01",
+  "last_status": "2026-12-21T07",
   "shopify": {
-   "fail_streak": 16,
+   "fail_streak": 17,
    "warned": true,
    "ever_ok": true
   },
