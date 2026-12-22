@@ -354091,16 +354091,32 @@
    "level": "digest",
    "first_seen": "2026-12-21T23:18:16+00:00",
    "blue_score": 0.007
+  },
+  "ebay:v1|206783872504|0": {
+   "id": "ebay:v1|206783872504|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/206783872504?_skw=road+bike&hash=item3025477df8:g:yv0AAeSwWm1rKcmV",
+   "title": "Planet X Carbon Fibre Road Bike 700C L Black Drop Bar Mechanical Rim Brakes",
+   "description": "",
+   "location": "SW11***",
+   "price_text": "\u00a3364.50",
+   "price": 364.5,
+   "image": "https://i.ebayimg.com/images/g/yv0AAeSwWm1rKcmV/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Planet X \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-22T03:57:20+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1052,
+   "fail_streak": 1053,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 526,
+   "fail_streak": 527,
    "warned": true,
    "ever_ok": true
   },
@@ -354110,15 +354126,15 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-21T01:14:24",
    "2026-12-21T07:15:25",
    "2026-12-21T16:52:37",
-   "2026-12-21T23:18:19"
+   "2026-12-21T23:18:19",
+   "2026-12-22T03:57:20"
   ],
   "last_heartbeat": "2026-12-21",
-  "last_status": "2026-12-21T23",
+  "last_status": "2026-12-22T03",
   "shopify": {
-   "fail_streak": 19,
+   "fail_streak": 20,
    "warned": true,
    "ever_ok": true
   },
