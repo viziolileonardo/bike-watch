@@ -355837,16 +355837,79 @@
    "level": "digest",
    "first_seen": "2026-12-23T02:48:30+00:00",
    "blue_score": 0.118
+  },
+  "ebay:v1|801074699424|0": {
+   "id": "ebay:v1|801074699424|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/801074699424?_skw=road+bike&hash=itemba83c5dca0:g:CaUAAeSwD1lrK4zB",
+   "title": "Orbea Gain D40 Disc Lights Yellow/Black",
+   "description": "",
+   "location": "G69***",
+   "price_text": "\u00a3822.70",
+   "price": 822.7,
+   "image": "https://i.ebayimg.com/images/g/CaUAAeSwD1lrK4zB/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Orbea \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-23T09:13:51+00:00"
+  },
+  "ebay:v1|960342680101|459568690741": {
+   "id": "ebay:v1|960342680101|459568690741",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/960342680101?_skw=road+bike&hash=itemdf98e26225:g:hdoAAeSwzzpq4eBf",
+   "title": "Campagnolo Bora WTO 45 Wheelset Road Bike Carbon Rim Brake Clincher Tubeless",
+   "description": "",
+   "location": "LU7***",
+   "price_text": "\u00a3899.00",
+   "price": 899.0,
+   "image": "https://i.ebayimg.com/images/g/hdoAAeSwzzpq4eBf/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-23T09:13:51+00:00",
+   "blue_score": 0.001
+  },
+  "ebay:v1|336956864365|0": {
+   "id": "ebay:v1|336956864365|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/336956864365?_skw=road+bike&hash=item4e7431b76d:g:ETQAAeSwHl1rK2m3",
+   "title": "Trek Domane SLR Carbon Road Bike 700C 56cm Black Ultegra Rim Brakes",
+   "description": "",
+   "location": "NP20***",
+   "price_text": "\u00a3639.10",
+   "price": 639.1,
+   "image": "https://i.ebayimg.com/images/g/ETQAAeSwHl1rK2m3/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Trek \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-23T09:13:51+00:00"
+  },
+  "marktplaats:m2479931938": {
+   "id": "marktplaats:m2479931938",
+   "source": "Marktplaats (NL)",
+   "query": "(catch-all newest)",
+   "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-racefietsen/m2479931938-canyon-ultimate-cf-sl-8-aero-ltd-2021-maat-2xl",
+   "title": "Canyon Ultimate CF SL 8 Aero LTD | 2021 | maat 2XL",
+   "description": "Te koop: mijn canyon ultimate cf sl 8 aero ltd, een snelle en lichte carbon racefiets voor lange renners (2xl, vanaf ongeveer 1,96 m). Specificaties \u2022 carbon frame en voorvork, kleur true grey &b",
+   "location": "Drachten",
+   "price_text": "\u20ac1950",
+   "price": 1950.0,
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/70cde7a1-0fbf-4bd3-919f-b56523d83475?rule=ecg_mp_eps$_82.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Canyon \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-23T09:13:51+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1057,
+   "fail_streak": 1058,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 531,
+   "fail_streak": 532,
    "warned": true,
    "ever_ok": true
   },
@@ -355856,14 +355919,14 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-22T03:57:20",
    "2026-12-22T10:55:11",
    "2026-12-22T17:45:24",
    "2026-12-22T22:32:06",
-   "2026-12-23T02:48:31"
+   "2026-12-23T02:48:31",
+   "2026-12-23T09:13:51"
   ],
-  "last_heartbeat": "2026-12-22",
-  "last_status": "2026-12-23T02",
+  "last_heartbeat": "2026-12-23",
+  "last_status": "2026-12-23T09",
   "shopify": {
    "fail_streak": 0,
    "warned": false,
