@@ -357067,16 +357067,110 @@
    "level": "digest",
    "first_seen": "2026-12-23T21:29:50+00:00",
    "blue_score": 0.056
+  },
+  "ebay:v1|920287378367|0": {
+   "id": "ebay:v1|920287378367|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/920287378367?_skw=road+bike&hash=itemd64566fbbf:g:O2wAAeSwX0JrLHaj",
+   "title": "VIPCOO H3 Electric Dirt Bike 48V 23Ah Battery 220Nm Torque Off-Road Motorcycle",
+   "description": "",
+   "location": "HA0***",
+   "price_text": "\u00a3795.00",
+   "price": 795.0,
+   "image": "https://i.ebayimg.com/images/g/O2wAAeSwX0JrLHaj/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) not a bicycle listing",
+   "level": "digest",
+   "first_seen": "2026-12-24T01:45:35+00:00"
+  },
+  "ebay:v1|840245532467|0": {
+   "id": "ebay:v1|840245532467|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/840245532467?_skw=road+bike&hash=itemc3a2895733:g:O0YAAeSwS2RrLGjr",
+   "title": "Massi Comp Team Road Bike, Full Shimano Tiagra 57cm Stunning.",
+   "description": "",
+   "location": "WF5***",
+   "price_text": "\u00a3363.70",
+   "price": 363.7,
+   "image": "https://i.ebayimg.com/images/g/O0YAAeSwS2RrLGjr/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-24T01:45:36+00:00",
+   "blue_score": 0.035
+  },
+  "ebay:v1|237270733762|0": {
+   "id": "ebay:v1|237270733762|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/237270733762?_skw=road+bike&hash=item373e7013c2:g:Og0AAeSwmMlrLFVR",
+   "title": "Cannondale 2016 CAADX 105 bicycle, used condition, black, 54 size.",
+   "description": "",
+   "location": "TW8***",
+   "price_text": "\u00a3465.70",
+   "price": 465.7,
+   "image": "https://i.ebayimg.com/images/g/Og0AAeSwmMlrLFVR/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Cannondale \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-24T01:45:36+00:00"
+  },
+  "ebay:v1|820518014510|0": {
+   "id": "ebay:v1|820518014510|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/820518014510?_skw=road+bike&hash=itembf0aaf4e2e:g:ODQAAeSwOHZrLEeA",
+   "title": "Factory Mx 50f Road Legal Dirt Bike Learner Friendly And A Very Good Bike",
+   "description": "",
+   "location": "CW4***",
+   "price_text": "\u00a31750.00",
+   "price": 1750.0,
+   "image": "https://i.ebayimg.com/images/g/ODQAAeSwOHZrLEeA/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) not a bicycle listing",
+   "level": "digest",
+   "first_seen": "2026-12-24T01:45:36+00:00"
+  },
+  "ebay:v1|801076437311|0": {
+   "id": "ebay:v1|801076437311|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/801076437311?_skw=road+bike&hash=itemba83e0613f:g:cgYAAeSwSblrLEOw",
+   "title": "SRAM RED POWER METER AXS DUB Carbon Road Crankset  48/35T 167.5mm 12 speed",
+   "description": "",
+   "location": "KT7***",
+   "price_text": "\u00a3336.70",
+   "price": 336.7,
+   "image": "https://i.ebayimg.com/images/g/cgYAAeSwSblrLEOw/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-24T01:45:36+00:00",
+   "blue_score": 0.0
+  },
+  "marktplaats:m2480187615": {
+   "id": "marktplaats:m2480187615",
+   "source": "Marktplaats (NL)",
+   "query": "(catch-all newest)",
+   "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-racefietsen/m2480187615-te-koop-racefiets-pinarello",
+   "title": "Te Koop Racefiets Pinarello",
+   "description": "Dit is een italiaans merk racefiets. Fiets is in goede staat, zitten nieuwe shifters op, nieuw stuurlint. Heeft een campiolo schakelset. Bandbreedte 25mm fiets is recent nog in onderhoud geweest. De f",
+   "location": "Eersel",
+   "price_text": "\u20ac470",
+   "price": 470.0,
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f2ad082d-8e00-4160-a33c-6ac527964163?rule=ecg_mp_eps$_82.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Pinarello \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-24T01:45:36+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1060,
+   "fail_streak": 1061,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 534,
+   "fail_streak": 535,
    "warned": true,
    "ever_ok": true
   },
@@ -357086,14 +357180,14 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-22T22:32:06",
    "2026-12-23T02:48:31",
    "2026-12-23T09:13:51",
    "2026-12-23T16:35:32",
-   "2026-12-23T21:29:52"
+   "2026-12-23T21:29:52",
+   "2026-12-24T01:45:36"
   ],
   "last_heartbeat": "2026-12-23",
-  "last_status": "2026-12-23T21",
+  "last_status": "2026-12-24T01",
   "shopify": {
    "fail_streak": 0,
    "warned": false,
