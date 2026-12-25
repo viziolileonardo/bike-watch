@@ -358250,16 +358250,63 @@
    "level": "digest",
    "first_seen": "2026-12-24T20:38:54+00:00",
    "blue_score": 0.003
+  },
+  "ebay:v1|366903220238|0": {
+   "id": "ebay:v1|366903220238|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/366903220238?_skw=road+bike&hash=item556d22d80e:g:mDcAAeSwIuVrLZLg",
+   "title": "Triban RC 120 Road Bike 700C M Frame Grey/Black Drop Bar Caliper Brakes",
+   "description": "",
+   "location": "CR4***",
+   "price_text": "\u00a3208.70",
+   "price": 208.7,
+   "image": "https://i.ebayimg.com/images/g/mDcAAeSwIuVrLZLg/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Triban \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-25T00:55:06+00:00"
+  },
+  "ebay:v1|880233767809|0": {
+   "id": "ebay:v1|880233767809|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/880233767809?_skw=road+bike&hash=itemccf2056381:g:WLMAAeSwWhNrLYfW",
+   "title": "Focus Izalco Race Large AL",
+   "description": "",
+   "location": "L33***",
+   "price_text": "\u00a3567.70",
+   "price": 567.7,
+   "image": "https://i.ebayimg.com/images/g/WLMAAeSwWhNrLYfW/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Focus \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-25T00:55:06+00:00"
+  },
+  "ebay:v1|960347650305|0": {
+   "id": "ebay:v1|960347650305|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/960347650305?_skw=road+bike&hash=itemdf992e3901:g:DXEAAeSwAAVrLXCG",
+   "title": "Sonder Colibri Titanium Road bike Size M (with upgrades)",
+   "description": "",
+   "location": "HR1***",
+   "price_text": "\u00a32760.70",
+   "price": 2760.7,
+   "image": "https://i.ebayimg.com/images/g/DXEAAeSwAAVrLXCG/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-25T00:55:06+00:00",
+   "blue_score": 0.065
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1064,
+   "fail_streak": 1065,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 538,
+   "fail_streak": 539,
    "warned": true,
    "ever_ok": true
   },
@@ -358269,16 +358316,16 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-23T21:29:52",
    "2026-12-24T01:45:36",
    "2026-12-24T07:57:21",
    "2026-12-24T15:14:29",
-   "2026-12-24T20:39:00"
+   "2026-12-24T20:39:00",
+   "2026-12-25T00:55:06"
   ],
   "last_heartbeat": "2026-12-24",
-  "last_status": "2026-12-24T20",
+  "last_status": "2026-12-25T00",
   "shopify": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "warned": false,
    "ever_ok": true
   },
