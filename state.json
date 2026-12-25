@@ -358297,16 +358297,48 @@
    "level": "digest",
    "first_seen": "2026-12-25T00:55:06+00:00",
    "blue_score": 0.065
+  },
+  "ebay:v1|168947556937|0": {
+   "id": "ebay:v1|168947556937|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/168947556937?_skw=road+bike&hash=item27560f2249:g:xM8AAeSw4GlrLg5g",
+   "title": "Specialized Tarmac Full Carbon Road Bike",
+   "description": "",
+   "location": "B75***",
+   "price_text": "\u00a3260.70",
+   "price": 260.7,
+   "image": "https://i.ebayimg.com/images/g/xM8AAeSw4GlrLg5g/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Specialized \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-25T07:08:02+00:00"
+  },
+  "ebay:v1|407455413476|0": {
+   "id": "ebay:v1|407455413476|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/407455413476?_skw=road+bike&hash=item5ede3c34e4:g:fvMAAeSw6dJrLdTu",
+   "title": "Y01 Electric Dirt Bike 3000W 48V 30Ah Off Road Motorbike Adults 14\" UK Stock",
+   "description": "",
+   "location": "B76***",
+   "price_text": "\u00a3799.00",
+   "price": 799.0,
+   "image": "https://i.ebayimg.com/images/g/fvMAAeSw6dJrLdTu/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) not a bicycle listing",
+   "level": "digest",
+   "first_seen": "2026-12-25T07:08:02+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1065,
+   "fail_streak": 1066,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 539,
+   "fail_streak": 540,
    "warned": true,
    "ever_ok": true
   },
@@ -358316,16 +358348,16 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-24T01:45:36",
    "2026-12-24T07:57:21",
    "2026-12-24T15:14:29",
    "2026-12-24T20:39:00",
-   "2026-12-25T00:55:06"
+   "2026-12-25T00:55:06",
+   "2026-12-25T07:08:02"
   ],
   "last_heartbeat": "2026-12-24",
-  "last_status": "2026-12-25T00",
+  "last_status": "2026-12-25T07",
   "shopify": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "warned": false,
    "ever_ok": true
   },
