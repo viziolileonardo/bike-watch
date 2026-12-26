@@ -358826,16 +358826,77 @@
    "ai_reason": "(rule) complete bike listed as Trek \u2014 no link to the stolen bike's components",
    "level": "digest",
    "first_seen": "2026-12-25T20:17:04+00:00"
+  },
+  "ebay:v1|880236050206|0": {
+   "id": "ebay:v1|880236050206|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/880236050206?_skw=road+bike&hash=itemccf228371e:g:dZQAAeSwqGVrLuUh",
+   "title": "Scott Foil 30 Carbon Road Bike - 2017 size Medium 54 cm frame",
+   "description": "",
+   "location": "SW3***",
+   "price_text": "\u00a3797.20",
+   "price": 797.2,
+   "image": "https://i.ebayimg.com/images/g/dZQAAeSwqGVrLuUh/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Scott \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-26T00:00:51+00:00"
+  },
+  "ebay:v1|336961807593|0": {
+   "id": "ebay:v1|336961807593|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/336961807593?_skw=road+bike&hash=item4e747d24e9:g:Z6wAAeSwC1BrLuQ0",
+   "title": "Shimano Ultegra FC-R8100 170mm Road Crankset Single Ring Hollowtech II 52-36",
+   "description": "",
+   "location": "HP18***",
+   "price_text": "\u00a3208.70",
+   "price": 208.7,
+   "image": "https://i.ebayimg.com/images/g/Z6wAAeSwC1BrLuQ0/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-26T00:00:51+00:00",
+   "blue_score": 0.0
+  },
+  "ebay:v1|287817028152|589654570744": {
+   "id": "ebay:v1|287817028152|589654570744",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/287817028152?_skw=road+bike&hash=item43033b5238:g:VCwAAeSw~-drLuI1",
+   "title": "Shimano GRX Di2 STI Shifter ST-RX825 Double Bled with BR-RX820 Calliper",
+   "description": "",
+   "location": "PE1***",
+   "price_text": "\u00a3256.53",
+   "price": 256.53,
+   "image": "https://i.ebayimg.com/images/g/VCwAAeSw~-drLuI1/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-26T00:00:51+00:00",
+   "blue_score": 0.0
+  },
+  "ebay:v1|840250072217|0": {
+   "id": "ebay:v1|840250072217|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/840250072217?_skw=road+bike&hash=itemc3a2ce9c99:g:sx0AAeSwAbtrLuD8",
+   "title": "Brooks B17 British Racing Green leather saddle \u2013 BRAND NEW",
+   "description": "",
+   "location": "IM8***",
+   "price_text": "\u00a3312.70",
+   "price": 312.7,
+   "image": "https://i.ebayimg.com/images/g/sx0AAeSwAbtrLuD8/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-26T00:00:51+00:00",
+   "blue_score": 0.0
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1068,
+   "fail_streak": 1069,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 542,
+   "fail_streak": 543,
    "warned": true,
    "ever_ok": true
   },
@@ -358845,17 +358906,17 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-24T20:39:00",
    "2026-12-25T00:55:06",
    "2026-12-25T07:08:02",
    "2026-12-25T14:44:59",
-   "2026-12-25T20:17:04"
+   "2026-12-25T20:17:04",
+   "2026-12-26T00:00:52"
   ],
   "last_heartbeat": "2026-12-25",
-  "last_status": "2026-12-25T20",
+  "last_status": "2026-12-26T00",
   "shopify": {
-   "fail_streak": 5,
-   "warned": false,
+   "fail_streak": 6,
+   "warned": true,
    "ever_ok": true
   },
   "ebay": {
