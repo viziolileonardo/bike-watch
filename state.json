@@ -358887,16 +358887,31 @@
    "level": "digest",
    "first_seen": "2026-12-26T00:00:51+00:00",
    "blue_score": 0.0
+  },
+  "ebay:v1|860265892968|0": {
+   "id": "ebay:v1|860265892968|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/860265892968?_skw=road+bike&hash=itemc84bd7cc68:g:8D0AAeSwLrRrLXm4",
+   "title": "CeramicSpeed OSPW System Oversized Pulley Wheel 11 Speed for Shimano R8000/R9100",
+   "description": "",
+   "location": "B68***",
+   "price_text": "\u00a3260.70",
+   "price": 260.7,
+   "image": "https://i.ebayimg.com/images/g/8D0AAeSwLrRrLXm4/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-26T05:45:35+00:00",
+   "blue_score": 0.004
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1069,
+   "fail_streak": 1070,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 543,
+   "fail_streak": 544,
    "warned": true,
    "ever_ok": true
   },
@@ -358906,16 +358921,16 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-25T00:55:06",
    "2026-12-25T07:08:02",
    "2026-12-25T14:44:59",
    "2026-12-25T20:17:04",
-   "2026-12-26T00:00:52"
+   "2026-12-26T00:00:52",
+   "2026-12-26T05:45:35"
   ],
   "last_heartbeat": "2026-12-25",
-  "last_status": "2026-12-26T00",
+  "last_status": "2026-12-26T05",
   "shopify": {
-   "fail_streak": 6,
+   "fail_streak": 7,
    "warned": true,
    "ever_ok": true
   },
