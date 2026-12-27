@@ -359818,16 +359818,47 @@
    "level": "digest",
    "first_seen": "2026-12-27T00:40:36+00:00",
    "blue_score": 0.002
+  },
+  "ebay:v1|801087502374|0": {
+   "id": "ebay:v1|801087502374|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/801087502374?_skw=road+bike&hash=itemba84893826:g:pwQAAeSwf61rMKGU",
+   "title": "Sram Red E1 Xplr Components",
+   "description": "",
+   "location": "TS5***",
+   "price_text": "\u00a31230.70",
+   "price": 1230.7,
+   "image": "https://i.ebayimg.com/images/g/pwQAAeSwf61rMKGU/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-27T06:40:52+00:00",
+   "blue_score": 0.0
+  },
+  "ebay:v1|366906663192|0": {
+   "id": "ebay:v1|366906663192|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/366906663192?_skw=road+bike&hash=item556d576118:g:KpwAAeSwXmhrMF4p",
+   "title": "Van Rysel Neo Racer Rival CF Carbon Disc Road Bike 700C NCR - LARGE",
+   "description": "",
+   "location": "OX12***",
+   "price_text": "\u00a31225.60",
+   "price": 1225.6,
+   "image": "https://i.ebayimg.com/images/g/KpwAAeSwXmhrMF4p/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Van Rysel \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-27T06:40:52+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1074,
+   "fail_streak": 1075,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 548,
+   "fail_streak": 549,
    "warned": true,
    "ever_ok": true
   },
@@ -359837,16 +359868,16 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-26T05:45:35",
    "2026-12-26T11:59:40",
    "2026-12-26T17:39:13",
    "2026-12-26T21:07:01",
-   "2026-12-27T00:40:36"
+   "2026-12-27T00:40:36",
+   "2026-12-27T06:40:52"
   ],
   "last_heartbeat": "2026-12-26",
-  "last_status": "2026-12-27T00",
+  "last_status": "2026-12-27T06",
   "shopify": {
-   "fail_streak": 11,
+   "fail_streak": 12,
    "warned": true,
    "ever_ok": true
   },
