@@ -359788,16 +359788,46 @@
    "level": "digest",
    "first_seen": "2026-12-26T21:07:00+00:00",
    "blue_score": 0.026
+  },
+  "ebay:v1|227679128216|0": {
+   "id": "ebay:v1|227679128216|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/227679128216?_skw=road+bike&hash=item3502bbca98:g:nwwAAeSwI~prMCy8",
+   "title": "Cerv\u00e9lo Soloist Road Bike 2024 105 di2",
+   "description": "",
+   "location": "OX1***",
+   "price_text": "\u00a32250.70",
+   "price": 2250.7,
+   "image": "https://i.ebayimg.com/images/g/nwwAAeSwI~prMCy8/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-27T00:40:36+00:00",
+   "blue_score": 0.086
+  },
+  "ebay:v1|287818485289|0": {
+   "id": "ebay:v1|287818485289|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/287818485289?_skw=road+bike&hash=item4303518e29:g:nNYAAeSwumZrMCqw",
+   "title": "Zipp 1080 Tubular Carbon Wheels Front and Rear Rim Brake 700c Wheelset Shimano",
+   "description": "",
+   "location": "W14***",
+   "price_text": "\u00a31434.70",
+   "price": 1434.7,
+   "image": "https://i.ebayimg.com/images/g/nNYAAeSwumZrMCqw/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-27T00:40:36+00:00",
+   "blue_score": 0.002
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1073,
+   "fail_streak": 1074,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 547,
+   "fail_streak": 548,
    "warned": true,
    "ever_ok": true
   },
@@ -359807,16 +359837,16 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-26T00:00:52",
    "2026-12-26T05:45:35",
    "2026-12-26T11:59:40",
    "2026-12-26T17:39:13",
-   "2026-12-26T21:07:01"
+   "2026-12-26T21:07:01",
+   "2026-12-27T00:40:36"
   ],
   "last_heartbeat": "2026-12-26",
-  "last_status": "2026-12-26T21",
+  "last_status": "2026-12-27T00",
   "shopify": {
-   "fail_streak": 10,
+   "fail_streak": 11,
    "warned": true,
    "ever_ok": true
   },
