@@ -364080,16 +364080,62 @@
    "ai_reason": "(rule) complete bike listed as Specialized \u2014 no link to the stolen bike's components",
    "level": "digest",
    "first_seen": "2026-12-29T23:58:17+00:00"
+  },
+  "ebay:v1|327532994333|0": {
+   "id": "ebay:v1|327532994333|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/327532994333?_skw=road+bike&hash=item4c427cdf1d:g:OigAAeSwUK5rNGFe",
+   "title": "MOST Talon Ultra Light Handlebar 40-100",
+   "description": "",
+   "location": "E14***",
+   "price_text": "\u00a3350.00",
+   "price": 350.0,
+   "image": "https://i.ebayimg.com/images/g/OigAAeSwUK5rNGFe/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-30T06:10:14+00:00",
+   "blue_score": 0.0
+  },
+  "ebay:v1|366911855438|0": {
+   "id": "ebay:v1|366911855438|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/366911855438?_skw=road+bike&hash=item556da69b4e:g:afIAAeSwBu9rNEds",
+   "title": "Shimano Ultegra Di2 2x11 Speed disc brake groupset",
+   "description": "",
+   "location": "SE15***",
+   "price_text": "\u00a3363.70",
+   "price": 363.7,
+   "image": "https://i.ebayimg.com/images/g/afIAAeSwBu9rNEds/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-30T06:10:14+00:00",
+   "blue_score": 0.0
+  },
+  "marktplaats:m2477733370": {
+   "id": "marktplaats:m2477733370",
+   "source": "Marktplaats (NL)",
+   "query": "(catch-all newest)",
+   "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-racefietsen/m2477733370-canyon-inflite-cf-sl-cyclocross-gravelbike-ultegra-rx",
+   "title": "Canyon inflite cf sl cyclocross / gravelbike Ultegra rx",
+   "description": "Te koop aangeboden, mijn canyon inflite cf sl in nette staat. Een lichte, sportieve en veelzijdige carbon fiets, afgemonteerd met shimano ultegra rx de inflite is van oorsprong een cyclocrossfiets, ma",
+   "location": "Heythuysen",
+   "price_text": "\u20ac1500",
+   "price": 1500.0,
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/23051fe9-e19e-43f4-811f-b0c5105e5d3d?rule=ecg_mp_eps$_82.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Canyon \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-30T06:10:14+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1085,
+   "fail_streak": 1086,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 559,
+   "fail_streak": 560,
    "warned": true,
    "ever_ok": true
   },
@@ -364099,15 +364145,15 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-29T03:17:44",
    "2026-12-29T11:03:23",
    "2026-12-29T18:47:50",
-   "2026-12-29T23:58:19"
+   "2026-12-29T23:58:19",
+   "2026-12-30T06:10:14"
   ],
   "last_heartbeat": "2026-12-29",
-  "last_status": "2026-12-29T23",
+  "last_status": "2026-12-30T06",
   "shopify": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "warned": false,
    "ever_ok": true
   },
