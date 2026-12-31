@@ -365830,16 +365830,78 @@
    "ai_reason": "(rule) complete bike listed as Cube \u2014 no link to the stolen bike's components",
    "level": "digest",
    "first_seen": "2026-12-31T01:23:34+00:00"
+  },
+  "ebay:v1|198903448493|0": {
+   "id": "ebay:v1|198903448493|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/198903448493?_skw=road+bike&hash=item2e4f91c3ad:g:ViAAAeSwJDxrNgoG",
+   "title": "Pinnacle Laterite 3 Road Bike (Never Been On The Road) 50cm Black",
+   "description": "",
+   "location": "SE5***",
+   "price_text": "\u00a3260.70",
+   "price": 260.7,
+   "image": "https://i.ebayimg.com/images/g/ViAAAeSwJDxrNgoG/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-31T08:29:08+00:00",
+   "blue_score": 0.0
+  },
+  "ebay:v1|820546706319|0": {
+   "id": "ebay:v1|820546706319|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/820546706319?_skw=road+bike&hash=itembf0c651b8f:g:VVAAAeSw2R5rNgcT",
+   "title": "mens carbon road bike",
+   "description": "",
+   "location": "NN12***",
+   "price_text": "\u00a3250.00",
+   "price": 250.0,
+   "image": "https://i.ebayimg.com/images/g/VVAAAeSw2R5rNgcT/s-l225.jpg",
+   "level": "digest",
+   "first_seen": "2026-12-31T08:29:08+00:00",
+   "blue_score": 0.0
+  },
+  "ebay:v1|138042459906|0": {
+   "id": "ebay:v1|138042459906|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/138042459906?_skw=road+bike&hash=item2023f8c702:g:q58AAeSwfLZrNgTc",
+   "title": "Canyon Ultimate CF SL Carbon Road Bike \u2013 Large - Full Carbon",
+   "description": "",
+   "location": "SE16***",
+   "price_text": "\u00a3822.70",
+   "price": 822.7,
+   "image": "https://i.ebayimg.com/images/g/q58AAeSwfLZrNgTc/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Canyon \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-31T08:29:08+00:00"
+  },
+  "ebay:v1|336971556953|0": {
+   "id": "ebay:v1|336971556953|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/336971556953?_skw=road+bike&hash=item4e7511e859:g:ls4AAeSwjm5rNffu",
+   "title": "Cannondale SystemSix Carbon Ultegra 62cm/XL",
+   "description": "",
+   "location": "RG4***",
+   "price_text": "\u00a31842.70",
+   "price": 1842.7,
+   "image": "https://i.ebayimg.com/images/g/ls4AAeSwjm5rNffu/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) complete bike listed as Cannondale \u2014 no link to the stolen bike's components",
+   "level": "digest",
+   "first_seen": "2026-12-31T08:29:08+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1089,
+   "fail_streak": 1090,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 563,
+   "fail_streak": 564,
    "warned": true,
    "ever_ok": true
   },
@@ -365849,15 +365911,15 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-30T06:10:14",
    "2026-12-30T14:11:55",
    "2026-12-30T20:46:01",
-   "2026-12-31T01:23:35"
+   "2026-12-31T01:23:35",
+   "2026-12-31T08:29:09"
   ],
   "last_heartbeat": "2026-12-30",
-  "last_status": "2026-12-31T01",
+  "last_status": "2026-12-31T08",
   "shopify": {
-   "fail_streak": 7,
+   "fail_streak": 8,
    "warned": true,
    "ever_ok": true
   },
