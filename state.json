@@ -367045,16 +367045,32 @@
    "ai_reason": "(rule) complete bike listed as Giant \u2014 no link to the stolen bike's components",
    "level": "digest",
    "first_seen": "2026-12-31T22:20:32+00:00"
+  },
+  "ebay:v1|138043858311|0": {
+   "id": "ebay:v1|138043858311|0",
+   "source": "eBay",
+   "query": "road bike",
+   "url": "https://www.ebay.co.uk/itm/138043858311?_skw=road+bike&hash=item20240e1d87:g:K60AAeSw~VlrNtob",
+   "title": "Electric Off-Road Pocket Dirt Bike Mini Moto, Black/Grey - Pocket Bikes",
+   "description": "",
+   "location": "BH3***",
+   "price_text": "\u00a31281.70",
+   "price": 1281.7,
+   "image": "https://i.ebayimg.com/images/g/K60AAeSw~VlrNtob/s-l225.jpg",
+   "fp": true,
+   "ai_reason": "(rule) not a bicycle listing",
+   "level": "digest",
+   "first_seen": "2027-01-01T03:04:25+00:00"
   }
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1092,
+   "fail_streak": 1093,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 566,
+   "fail_streak": 567,
    "warned": true,
    "ever_ok": true
   },
@@ -367064,15 +367080,15 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2026-12-31T01:23:35",
    "2026-12-31T08:29:09",
    "2026-12-31T16:40:52",
-   "2026-12-31T22:20:33"
+   "2026-12-31T22:20:33",
+   "2027-01-01T03:04:25"
   ],
   "last_heartbeat": "2026-12-31",
-  "last_status": "2026-12-31T22",
+  "last_status": "2027-01-01T03",
   "shopify": {
-   "fail_streak": 10,
+   "fail_streak": 11,
    "warned": true,
    "ever_ok": true
   },
