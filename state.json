@@ -368481,12 +368481,12 @@
  },
  "health": {
   "gumtree": {
-   "fail_streak": 1096,
+   "fail_streak": 1097,
    "warned": true,
    "ever_ok": true
   },
   "kleinanzeigen": {
-   "fail_streak": 570,
+   "fail_streak": 571,
    "warned": true,
    "ever_ok": true
   },
@@ -368496,15 +368496,15 @@
    "ever_ok": true
   },
   "sweeps": [
-   "2027-01-01T03:04:25",
    "2027-01-01T10:57:28",
    "2027-01-01T18:40:40",
-   "2027-01-02T00:17:42"
+   "2027-01-02T00:17:42",
+   "2027-01-02T06:25:18"
   ],
   "last_heartbeat": "2027-01-01",
-  "last_status": "2027-01-02T00",
+  "last_status": "2027-01-02T06",
   "shopify": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "warned": false,
    "ever_ok": true
   },
